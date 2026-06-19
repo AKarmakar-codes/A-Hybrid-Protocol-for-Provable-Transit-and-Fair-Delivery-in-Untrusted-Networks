@@ -1,0 +1,212 @@
+<anim ver="netanim-3.109" filetype="animation" >
+<node id="0" sysId="0" locX="10" locY="50" />
+<node id="1" sysId="0" locX="50" locY="50" />
+<node id="2" sysId="0" locX="90" locY="50" />
+<node id="3" sysId="0" locX="50" locY="20" />
+<nu p="c" t="0" id="0" r="255" g="0" b="0" />
+<nu p="c" t="0" id="1" r="255" g="0" b="0" />
+<nu p="c" t="0" id="2" r="255" g="0" b="0" />
+<nu p="c" t="0" id="3" r="255" g="0" b="0" />
+<link fromId="0" toId="1" fd="10.1.1.1~00:00:00:00:00:01" td="10.1.1.2~00:00:00:00:00:02" ld="" />
+<link fromId="0" toId="3" fd="10.1.3.1~00:00:00:00:00:05" td="10.1.3.2~00:00:00:00:00:06" ld="" />
+<nonp2plinkproperties id="0" ipAddress="127.0.0.1~00:00:00:00:00:00" channelType="Unknown channel" />
+<link fromId="1" toId="2" fd="10.1.2.1~00:00:00:00:00:03" td="10.1.2.2~00:00:00:00:00:04" ld="" />
+<nonp2plinkproperties id="1" ipAddress="127.0.0.1~00:00:00:00:00:00" channelType="Unknown channel" />
+<link fromId="2" toId="3" fd="10.1.4.1~00:00:00:00:00:07" td="10.1.4.2~00:00:00:00:00:08" ld="" />
+<nonp2plinkproperties id="2" ipAddress="127.0.0.1~00:00:00:00:00:00" channelType="Unknown channel" />
+<nonp2plinkproperties id="3" ipAddress="127.0.0.1~00:00:00:00:00:00" channelType="Unknown channel" />
+<ip n="0" >
+<address >10.1.1.1</address>
+
+<address >10.1.3.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="0" >
+<address >10.1.1.1</address>
+
+<address >10.1.3.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="0" >
+<address >10.1.1.1</address>
+
+<address >10.1.3.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="1" >
+<address >10.1.1.2</address>
+
+<address >10.1.2.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="1" >
+<address >10.1.1.2</address>
+
+<address >10.1.2.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="1" >
+<address >10.1.1.2</address>
+
+<address >10.1.2.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="2" >
+<address >10.1.2.2</address>
+
+<address >10.1.4.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="2" >
+<address >10.1.2.2</address>
+
+<address >10.1.4.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="2" >
+<address >10.1.2.2</address>
+
+<address >10.1.4.1</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="3" >
+<address >10.1.3.2</address>
+
+<address >10.1.4.2</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="3" >
+<address >10.1.3.2</address>
+
+<address >10.1.4.2</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ip n="3" >
+<address >10.1.3.2</address>
+
+<address >10.1.4.2</address>
+
+<address >127.0.0.1</address>
+
+</ip>
+<ipv6 n="0" >
+<address >::1</address>
+
+</ipv6>
+<ipv6 n="1" >
+<address >::1</address>
+
+</ipv6>
+<ipv6 n="2" >
+<address >::1</address>
+
+</ipv6>
+<ipv6 n="3" >
+<address >::1</address>
+
+</ipv6>
+<nu p="s" t="0" id="0" w="1" h="1" />
+<nu p="s" t="0" id="1" w="1" h="1" />
+<nu p="s" t="0" id="2" w="1" h="1" />
+<nu p="s" t="0" id="3" w="1" h="1" />
+<ncs ncId="0" n="RemainingEnergy" t="DOUBLE" />
+<nu p="d" t="0" id="0" descr="Sender (S)" />
+<nu p="c" t="0" id="0" r="0" g="255" b="0" />
+<nu p="d" t="0" id="1" descr="Router (R)" />
+<nu p="c" t="0" id="1" r="0" g="0" b="255" />
+<nu p="d" t="0" id="2" descr="Receiver (D)" />
+<nu p="c" t="0" id="2" r="255" g="165" b="0" />
+<nu p="d" t="0" id="3" descr="Ledger (L)" />
+<nu p="c" t="0" id="3" r="255" g="0" b="0" />
+<p fId="0" fbTx="1.000001" lbTx="1.000001085" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 0 flags [none] length: 104 10.1.1.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 84 5000 &gt; 5000) Payload (size=76)" tId="1" fbRx="1.001001" lbRx="1.001001085" />
+<p fId="1" fbTx="1.001001085" lbTx="1.00100117" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 63 id 0 protocol 17 offset (bytes) 0 flags [none] length: 104 10.1.1.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 84 5000 &gt; 5000) Payload (size=76)" tId="2" fbRx="1.002001085" lbRx="1.00200117" />
+<p fId="2" fbTx="1.00216317" lbTx="1.002163256" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 0 flags [none] length: 106 10.1.2.2 &gt; 10.1.1.1) ns3::UdpHeader (length: 86 5000 &gt; 5000) Payload (size=78)" tId="1" fbRx="1.00316317" lbRx="1.003163256" />
+<p fId="1" fbTx="1.003163256" lbTx="1.003163342" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 63 id 0 protocol 17 offset (bytes) 0 flags [none] length: 106 10.1.2.2 &gt; 10.1.1.1) ns3::UdpHeader (length: 86 5000 &gt; 5000) Payload (size=78)" tId="0" fbRx="1.004163256" lbRx="1.004163342" />
+<p fId="0" fbTx="1.004225342" lbTx="1.004226544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.005225342" lbRx="1.005226544" />
+<p fId="0" fbTx="1.004226544" lbTx="1.004227746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.005226544" lbRx="1.005227746" />
+<p fId="0" fbTx="1.004227746" lbTx="1.004228717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.005227746" lbRx="1.005228717" />
+<p fId="0" fbTx="1.004334342" lbTx="1.004335544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 1 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.005334342" lbRx="1.005335544" />
+<p fId="0" fbTx="1.004335544" lbTx="1.004336746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 1 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.005335544" lbRx="1.005336746" />
+<p fId="0" fbTx="1.004336746" lbTx="1.004337717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 1 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.005336746" lbRx="1.005337717" />
+<p fId="0" fbTx="1.004442342" lbTx="1.004443544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 2 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.005442342" lbRx="1.005443544" />
+<p fId="0" fbTx="1.004443544" lbTx="1.004444746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 2 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.005443544" lbRx="1.005444746" />
+<p fId="0" fbTx="1.004444746" lbTx="1.004445717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 2 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.005444746" lbRx="1.005445717" />
+<p fId="0" fbTx="1.004550342" lbTx="1.004551544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 3 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.005550342" lbRx="1.005551544" />
+<p fId="0" fbTx="1.004551544" lbTx="1.004552746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 3 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.005551544" lbRx="1.005552746" />
+<p fId="0" fbTx="1.004552746" lbTx="1.004553717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 3 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.005552746" lbRx="1.005553717" />
+<p fId="0" fbTx="1.004658342" lbTx="1.004659544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 4 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.005658342" lbRx="1.005659544" />
+<p fId="0" fbTx="1.004659544" lbTx="1.004660746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 4 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.005659544" lbRx="1.005660746" />
+<p fId="0" fbTx="1.004660746" lbTx="1.004661717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 4 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.005660746" lbRx="1.005661717" />
+<p fId="0" fbTx="1.004766342" lbTx="1.004767544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 5 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.005766342" lbRx="1.005767544" />
+<p fId="0" fbTx="1.004767544" lbTx="1.004768746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 5 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.005767544" lbRx="1.005768746" />
+<p fId="0" fbTx="1.004768746" lbTx="1.004769717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 5 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.005768746" lbRx="1.005769717" />
+<p fId="0" fbTx="1.004873342" lbTx="1.004874544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 6 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.005873342" lbRx="1.005874544" />
+<p fId="0" fbTx="1.004874544" lbTx="1.004875746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 6 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.005874544" lbRx="1.005875746" />
+<p fId="0" fbTx="1.004875746" lbTx="1.004876717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 6 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.005875746" lbRx="1.005876717" />
+<p fId="0" fbTx="1.004980342" lbTx="1.004981544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 7 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.005980342" lbRx="1.005981544" />
+<p fId="0" fbTx="1.004981544" lbTx="1.004982746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 7 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.005981544" lbRx="1.005982746" />
+<p fId="0" fbTx="1.004982746" lbTx="1.004983717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 7 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.005982746" lbRx="1.005983717" />
+<p fId="0" fbTx="1.005088342" lbTx="1.005089544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 8 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.006088342" lbRx="1.006089544" />
+<p fId="0" fbTx="1.005089544" lbTx="1.005090746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 8 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.006089544" lbRx="1.006090746" />
+<p fId="0" fbTx="1.005090746" lbTx="1.005091717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 8 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.006090746" lbRx="1.006091717" />
+<p fId="0" fbTx="1.005195342" lbTx="1.005196544" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 9 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 4152 49153 &gt; 5000) Payload Fragment [0:1472]" tId="1" fbRx="1.006195342" lbRx="1.006196544" />
+<p fId="0" fbTx="1.005196544" lbTx="1.005197746" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 9 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [1472:2952]" tId="1" fbRx="1.006196544" lbRx="1.006197746" />
+<p fId="0" fbTx="1.005197746" lbTx="1.005198717" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 9 protocol 17 offset (bytes) 2960 flags [none] length: 1212 10.1.1.1 &gt; 10.1.1.2) Payload Fragment [2952:4144]" tId="1" fbRx="1.006197746" lbRx="1.006198717" />
+<p fId="1" fbTx="1.005253717" lbTx="1.005254919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.006253717" lbRx="1.006254919" />
+<p fId="1" fbTx="1.005254919" lbTx="1.005256121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.006254919" lbRx="1.006256121" />
+<p fId="1" fbTx="1.005256121" lbTx="1.005257063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.006256121" lbRx="1.006257063" />
+<p fId="1" fbTx="1.005353717" lbTx="1.005354919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 1 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.006353717" lbRx="1.006354919" />
+<p fId="1" fbTx="1.005354919" lbTx="1.005356121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 1 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.006354919" lbRx="1.006356121" />
+<p fId="1" fbTx="1.005356121" lbTx="1.005357063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 1 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.006356121" lbRx="1.006357063" />
+<p fId="0" fbTx="1.005395342" lbTx="1.005395369" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 10 protocol 17 offset (bytes) 0 flags [none] length: 32 10.1.1.1 &gt; 10.1.1.2) ns3::UdpHeader (length: 12 49153 &gt; 5000) Payload (size=4)" tId="1" fbRx="1.006395342" lbRx="1.006395369" />
+<p fId="1" fbTx="1.005458717" lbTx="1.005459919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 2 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.006458717" lbRx="1.006459919" />
+<p fId="1" fbTx="1.005459919" lbTx="1.005461121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 2 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.006459919" lbRx="1.006461121" />
+<p fId="1" fbTx="1.005461121" lbTx="1.005462063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 2 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.006461121" lbRx="1.006462063" />
+<p fId="1" fbTx="1.005563717" lbTx="1.005564919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 3 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.006563717" lbRx="1.006564919" />
+<p fId="1" fbTx="1.005564919" lbTx="1.005566121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 3 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.006564919" lbRx="1.006566121" />
+<p fId="1" fbTx="1.005566121" lbTx="1.005567063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 3 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.006566121" lbRx="1.006567063" />
+<p fId="1" fbTx="1.005671717" lbTx="1.005672919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 4 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.006671717" lbRx="1.006672919" />
+<p fId="1" fbTx="1.005672919" lbTx="1.005674121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 4 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.006672919" lbRx="1.006674121" />
+<p fId="1" fbTx="1.005674121" lbTx="1.005675063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 4 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.006674121" lbRx="1.006675063" />
+<p fId="1" fbTx="1.005779717" lbTx="1.005780919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 5 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.006779717" lbRx="1.006780919" />
+<p fId="1" fbTx="1.005780919" lbTx="1.005782121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 5 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.006780919" lbRx="1.006782121" />
+<p fId="1" fbTx="1.005782121" lbTx="1.005783063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 5 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.006782121" lbRx="1.006783063" />
+<p fId="1" fbTx="1.005895717" lbTx="1.005896919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 6 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.006895717" lbRx="1.006896919" />
+<p fId="1" fbTx="1.005896919" lbTx="1.005898121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 6 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.006896919" lbRx="1.006898121" />
+<p fId="1" fbTx="1.005898121" lbTx="1.005899063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 6 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.006898121" lbRx="1.006899063" />
+<p fId="1" fbTx="1.005993717" lbTx="1.005994919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 7 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.006993717" lbRx="1.006994919" />
+<p fId="1" fbTx="1.005994919" lbTx="1.005996121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 7 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.006994919" lbRx="1.006996121" />
+<p fId="1" fbTx="1.005996121" lbTx="1.005997063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 7 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.006996121" lbRx="1.006997063" />
+<p fId="1" fbTx="1.006101717" lbTx="1.006102919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 8 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.007101717" lbRx="1.007102919" />
+<p fId="1" fbTx="1.006102919" lbTx="1.006104121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 8 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.007102919" lbRx="1.007104121" />
+<p fId="1" fbTx="1.006104121" lbTx="1.006105063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 8 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.007104121" lbRx="1.007105063" />
+<p fId="1" fbTx="1.006208717" lbTx="1.006209919" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 9 protocol 17 offset (bytes) 0 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 4116 49153 &gt; 5000) Payload Fragment [0:1472]" tId="2" fbRx="1.007208717" lbRx="1.007209919" />
+<p fId="1" fbTx="1.006209919" lbTx="1.006211121" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 9 protocol 17 offset (bytes) 1480 flags [MF] length: 1500 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [1472:2952]" tId="2" fbRx="1.007209919" lbRx="1.007211121" />
+<p fId="1" fbTx="1.006211121" lbTx="1.006212063" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 9 protocol 17 offset (bytes) 2960 flags [none] length: 1176 10.1.2.1 &gt; 10.1.2.2) Payload Fragment [2952:4108]" tId="2" fbRx="1.007211121" lbRx="1.007212063" />
+<p fId="1" fbTx="1.006395369" lbTx="1.006395396" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 10 protocol 17 offset (bytes) 0 flags [none] length: 32 10.1.2.1 &gt; 10.1.2.2) ns3::UdpHeader (length: 12 49153 &gt; 5000) Payload (size=4)" tId="2" fbRx="1.007395369" lbRx="1.007395396" />
+<p fId="2" fbTx="1.007395396" lbTx="1.007395483" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 1 protocol 17 offset (bytes) 0 flags [none] length: 107 10.1.2.2 &gt; 10.1.1.1) ns3::UdpHeader (length: 87 5000 &gt; 5000) Payload (size=79)" tId="1" fbRx="1.008395396" lbRx="1.008395483" />
+<p fId="1" fbTx="1.008395483" lbTx="1.00839557" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 63 id 1 protocol 17 offset (bytes) 0 flags [none] length: 107 10.1.2.2 &gt; 10.1.1.1) ns3::UdpHeader (length: 87 5000 &gt; 5000) Payload (size=79)" tId="0" fbRx="1.009395483" lbRx="1.00939557" />
+<p fId="2" fbTx="3.007395396" lbTx="3.007396556" meta-info="ns3::PppHeader (Point-to-Point Protocol: IP (0x0021)) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 0 protocol 17 offset (bytes) 0 flags [none] length: 143 10.1.4.1 &gt; 10.1.4.2) ns3::UdpHeader (length: 123 5000 &gt; 5000) Payload (size=115)" tId="3" fbRx="3.017395396" lbRx="3.017396556" />
+</anim>
